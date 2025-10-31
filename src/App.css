@@ -1,38 +1,252 @@
+/*
+body {
+    background-color: aliceblue;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+
+body.dark {
+    background-color: #1a1a1a;
+    color: #ffffff;
+}
+
+body.dark .sidebar {
+    background-color: #2d2d2d;
+    border-color: #444;
+}
+
+body.dark .sidebar-nav div {
+    background-color: #3d3d3d;
+    border-color: #555;
+    color: #fff;
+}
+
+body.dark .sidebar-nav div:hover {
+    background-color: #4a4a4a;
+    border-color: #666;
+}
+
+body.dark .indicators,
+body.dark .widget,
+body.dark .indicator {
+    background-color: #2d2d2d;
+    border-color: #444;
+    color: #fff;
+}
+
+body.dark .widgets-title,
+body.dark .indicators-title {
+    color: #fff;
+}
+
+body.dark .widget h4,
+body.dark .indicator h2 {
+    color: #ccc;
+}
+
+body.dark .theme-toggle,
+body.dark .profile,
+body.dark .user-inf {
+    border-color: #555;
+    background-color: #2d2d2d;
+}
+
+body.dark .name-sur {
+    color: #7dd3fc;
+}
+
+body.dark .post {
+    color: #4ade80;
+}
+
+body.dark {
+    --background-color: #ff0000;
+    --sidebar-bg-color: #242526;
+    --sidebar-bg-active-color: #3A3B3C;
+    --sidebar-active-color: #CCCCCC;
+}
+*/
+
 .App {
-  text-align: center;
+    display: flex;
+    gap: 5px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+:root {
+  --background-color: aliceblue;
+  --sidebar-bg-color: #ffffff;
+  --sidebar-border-color: black;
+  --sidebar-item-bg: #dcedff;
+  --sidebar-item-hover-bg: #70aefe;
+  --text-color: black;
+  --indicators-bg: #ffffff;
+  --widget-bg: #ffffff;
+  --name-color: rgb(17, 160, 136);
+  --post-color: rgb(2, 207, 108);
+  --logout-btn-bg: #ff4c38;
+  --logout-btn-hover: #a91b1b;
+  --logout-btn-color:  #ffffff;
+  --usinf-border-color: rgb(17, 160, 136);
+  --name-sur-color:rgb(17, 160, 136);
+  --post-color:rgb(17, 160, 136);
+  --theme-tgl-bg: #a6d5eb;
+  --amount-color: #cd6a00;
+  --hover-color:rgb(11, 129, 202);
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.dark {
+  --background-color: #1a1a1a;
+  --sidebar-bg-color: #2d2d2d;
+  --sidebar-border-color: #444;
+  --sidebar-item-bg: #3d3d3d;
+  --sidebar-item-hover-bg: #4a4a4a;
+  --text-color: #ffffff;
+  --indicators-bg: #2d2d2d;
+  --widget-bg: #2d2d2d;
+  --name-color: #7dd3fc;
+  --post-color: #4ade80;
+  --logout-btn-bg: #dc2626;
+  --logout-btn-hover: #741414;
+  --logout-btn-color:  #ffffff;
+  --usinf-border-color: rgb(1, 156, 130);
+  --name-sur-color:rgb(0, 181, 150);
+  --post-color:rgb(0, 181, 150);
+  --theme-tgl-bg: #7e7e7e;
+  --amount-color: #e1c300;
+  --hover-color:rgb(255, 249, 90);
 }
 
-.App-link {
-  color: #61dafb;
+.settings {
+    color: var(--text-color);
+    background-color: var(--sidebar-item-bg);
+    border-color: var(--text-color-indwid);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.settings:hover {
+    background-color: var(--theme-tgl-bg);
+}
+
+.theme-color:hover {
+    border-color: var(--usinf-border-color);
+}
+
+.profile {
+    background-color: var(--sidebar-bg-color);
+}
+
+.avatar:hover {
+    border-color: var(--hover-color);
+}
+
+.theme-toggle {
+    background-color: var(--sidebar-bg-color);
+}
+
+.theme-toggle:hover {
+    background-color: var(--hover-color);
+}
+.user-inf {
+    border-color: var(--usinf-border-color);
+}
+
+.name-sur {
+    color: var(--name-sur-color);
+}
+
+.post {
+    color: var(--name-sur-color);
+}
+
+.indicators {
+    background-color:var(--sidebar-bg-color);
+    border-color: var(--sidebar-border-color);
+    color: var(--text-color);
+}
+
+.indicator:hover {
+    background-color: var(--theme-tgl-bg);
+}
+
+.indicators h2 {
+    color: var(--text-color-indwid);
+}
+
+.amount-line {
+    color: var(--amount-color);
+}
+
+.indicator {
+    background-color: var(--sidebar-item-bg);
+    border-color: var(--sidebar-border-color);
+}
+
+.indicators-title {
+    color: var(--text-color);
+}
+
+.change.positive {
+  color: var(--usinf-border-color);
+}
+
+.change.negative {
+  color: var(--logout-btn-bg);
+}
+
+.widgets {
+    background-color:var(--sidebar-bg-color);
+    border-color: var(--sidebar-border-color);
+}
+
+.widgets-title {
+    color: var(--text-color);
+}
+.widget {
+    background-color: var(--sidebar-item-bg);
+    border-color: var(--sidebar-border-color);
+    color: var(--text-color);
+}
+
+.widget h4 {
+    color: var(--text-color-indwid);
+}
+
+.quantity {
+    color: var(--usinf-border-color);
+}
+
+.sidebar {
+  background-color: var(--sidebar-bg-color);
+  border-color: var(--sidebar-border-color);
+}
+
+.sidebar-nav div {
+  background-color: var(--sidebar-item-bg);
+  border-color: var(--sidebar-border-color);
+  color: var(--text-color);
+}
+
+.sidebar-nav div:hover {
+  background-color: var(--theme-tgl-bg);
+  color: var(--text-color-light);
+}
+
+.logout-btn:hover {
+    background-color: var(--logout-btn-hover);
+}
+
+.logout-btn {
+    background-color: var(--logout-btn-bg);
+    color: var(--logout-btn-color);
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s;
 }

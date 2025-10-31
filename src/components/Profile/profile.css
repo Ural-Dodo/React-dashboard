@@ -1,0 +1,45 @@
+.profile {
+    width: 170px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;    
+    height: 240px;
+    padding: 5px; 
+    gap: 15px;
+}
+
+.profile div1 {
+    display: flex;
+    flex-direction: row;
+}
+
+.avatar {
+    margin: 0 auto;
+    border: 1px solid;
+    border-radius: 100px;
+    width: 120px;
+    height: auto;
+}
+
+.avatar:hover {
+    border: 2px solid;
+}
+
+
+.user-inf {
+    border:1px solid;
+    border-radius: 6px;
+    padding: 11px;
+}
+
+.name-sur {
+    display: flex;
+    justify-content: center;
+    font-size: 10px;
+    gap: 10px;
+    margin-top: -10px;
+}
+
+.post {
+    text-align: center;
+}

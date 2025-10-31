@@ -1,0 +1,47 @@
+.indicators{
+  border: 1px solid;
+  border-radius: 6px;
+  height: 240px;
+  padding: 0 10px 10px 10px;
+}
+
+.headerIndicators {
+  display: flex;
+  flex-direction: row;
+}
+
+.indicators-title { 
+  flex: 1;
+  padding: 5px; 
+  
+}
+
+.indicators-grid {
+  justify-content: center;
+  display: flex;
+  gap: 10px;
+  flex: 1;
+}
+.indicator {
+  border-radius: 6px;
+  border: 1px solid;
+  height: 145px;
+  text-align: left;
+  padding: 0px 8px 10px 8px;
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.indicator h4 {
+  margin-top: 0;
+}
+
+.amount-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
